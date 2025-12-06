@@ -1,0 +1,109 @@
+:root{
+    --color_one: #ffe4ec;
+    --color_two: #f7a1c4;
+    --color_three: #d36b9d;
+    --color_extra: #a51187;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    background-color: var(--color_three);
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    width: 320px;
+    height: 460px;
+    border-radius: 40px;
+    border: 3px solid rgb(200, 162, 200);
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn_cont {
+    display: flex;
+    gap: 10px;
+}
+
+.btn, .equals, .AC, .DE, .result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color_three);
+    font-weight: bold;
+    text-align: center;
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    background-color: rgb(255, 228, 236);
+    cursor: pointer;
+    outline: none;
+    border: none;
+    box-shadow: -1px 3px 2px 0px rgb(230, 150, 170);
+    transition: all .05s ease-in-out;
+}
+
+.btn, .equals, .AC, .DE{
+    text-shadow: 1px 1px 2px var(--color_two);
+}
+
+.btn:active,
+.equals:active,
+.AC:active,
+.DE:active {
+    transform: scale(.95);
+}
+
+.btn:not(.num),
+.equals,
+.AC,
+.DE {
+    color: var(--color_extra);
+    text-shadow: 1px 1px 2px var(--color_extra);
+}
+
+.result {
+    text-wrap: nowrap;
+    overflow: hidden;
+    border-radius: 20px;
+    cursor: auto;
+    text-shadow: 1px 1px 1px rgb(212, 212, 212);
+    font-weight: normal;
+    letter-spacing: 2px;
+    padding-inline: 10px;
+    text-align: right;
+    width: 270px;
+    color: rgb(165, 17, 135);
+    justify-content: end;
+    display: flex;
+    box-shadow: none;
+}
+
+.equals {
+    width:130px;
+    border-radius: 50px;
+}
